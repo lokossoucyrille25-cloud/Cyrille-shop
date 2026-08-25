@@ -1,5 +1,5 @@
 -- ============================================================
--- CHANCELIÈRE SHOP — Schéma Supabase (Postgres)
+-- Cyrille Shop— Schéma Supabase (Postgres)
 -- À exécuter dans l'éditeur SQL de votre projet Supabase
 -- ============================================================
 
